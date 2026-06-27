@@ -1,0 +1,702 @@
+[
+  {
+    "id": "b1",
+    "name": "Classic Ghee Podi Idli",
+    "category": "BREAKFAST",
+    "price": 12.00,
+    "description": "Three fluffy steamed rice cakes tossed in aromatic spiced lentil powder and pure unrefined ghee.",
+    "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "b2",
+    "name": "Imperial Crispy Dosa",
+    "category": "BREAKFAST",
+    "price": 14.50,
+    "description": "Golden, paper-thin fermented rice crepe served with ancestral coconut chutneys and sambar.",
+    "image_url": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b3",
+    "name": "Royal Saffron Poha",
+    "category": "BREAKFAST",
+    "price": 11.00,
+    "description": "Flattened rice flakes tempered with premium Kashmiri saffron, roasted peanuts, and fresh curry leaves.",
+    "image_url": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b4",
+    "name": "Paneer Bharwan Paratha",
+    "category": "BREAKFAST",
+    "price": 13.00,
+    "description": "Whole wheat flatbread stuffed with spiced, stone-ground paneer, served with white farmhouse butter.",
+    "image_url": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b5",
+    "name": "Heritage Medu Vada Stack",
+    "category": "BREAKFAST",
+    "price": 10.50,
+    "description": "Crispy fried black lentil donuts infused with cracked black pepper and fresh ginger spears.",
+    "image_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b6",
+    "name": "Shahi Rava Upma Platter",
+    "category": "BREAKFAST",
+    "price": 11.50,
+    "description": "Roasted semolina cooked to a velvety texture with broken cashews, garden vegetables, and pure cow ghee.",
+    "image_url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b7",
+    "name": "Avocado & Curry Leaf Toast",
+    "category": "BREAKFAST",
+    "price": 16.00,
+    "description": "Sourdough bread layered with tempered curry leaf oil, mashed hass avocado, and native microgreens.",
+    "image_url": "https://images.unsplash.com/photo-1541532713592-79a0317b6b77?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "b8",
+    "name": "Millet Porridge Royal",
+    "category": "BREAKFAST",
+    "price": 12.50,
+    "description": "Slow-stewed finger millets sweetened softly with wild multi-floral raw honey and toasted almond shavings.",
+    "image_url": "https://images.unsplash.com/photo-1541532713592-79a0317b6b77?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b9",
+    "name": "Peshawari Chole Bhature",
+    "category": "BREAKFAST",
+    "price": 15.00,
+    "description": "Puffed golden fried bread served with dark, intensely spiced chickpea curry infused with amla.",
+    "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "b10",
+    "name": "Almond Milk Oats Bowl",
+    "category": "BREAKFAST",
+    "price": 13.50,
+    "description": "Organic steel-cut oats simmered in fresh almond milk, topped with dynamic berries and chia.",
+    "image_url": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l1",
+    "name": "Royal Malabar Thali",
+    "category": "LUNCH",
+    "price": 28.00,
+    "description": "An imperial curation of heirloom curries, heritage rice, crisp papadum, and house-made pickles.",
+    "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "l2",
+    "name": "Smoked Tandoori Platter",
+    "category": "LUNCH",
+    "price": 24.00,
+    "description": "Clay-oven roasted succulent protein skewers infused with wild mint and mustard glazes.",
+    "image_url": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l3",
+    "name": "Deccani Mutton Fry",
+    "category": "LUNCH",
+    "price": 26.50,
+    "description": "Tender pasture-raised lamb slow-fried with caramelized onions, coconut slivers, and heavy Southern spices.",
+    "image_url": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l4",
+    "name": "Tandoori Pomfret Imperial",
+    "category": "LUNCH",
+    "price": 34.00,
+    "description": "Whole caught white pomfret fish coated in a tight crimson chili-yogurt paste, char-broiled instantly.",
+    "image_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "l5",
+    "name": "Kashmiri Rajma Shahi",
+    "category": "LUNCH",
+    "price": 18.00,
+    "description": "Deep red kidney beans simmered softly in a thick, highly spiced onion-tomato reduction over hours.",
+    "image_url": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l6",
+    "name": "Amritsari Kulcha Platter",
+    "category": "LUNCH",
+    "price": 17.50,
+    "description": "Crisp, flaky layered flatbread stuffed with spiced potatoes, baked in a tandoor, served with tangy chole.",
+    "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l7",
+    "name": "Coastal Prawn Sukka",
+    "category": "LUNCH",
+    "price": 29.00,
+    "description": "Fresh jumbo prawns tossed gently in dry-roasted grated coconut, mangalorean spices, and curry leaves.",
+    "image_url": "https://images.unsplash.com/photo-1559561853-08026ff7446d?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l8",
+    "name": "Shahi Paneer Tikka Wrap",
+    "category": "LUNCH",
+    "price": 16.50,
+    "description": "Char-grilled paneer cubes, crisp peppers, and mint chutney wrapped inside an artisan whole wheat rumali.",
+    "image_url": "https://images.unsplash.com/photo-1567102123718-798369ecf106?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l9",
+    "name": "Bengali Mustard Fish Curry",
+    "category": "LUNCH",
+    "price": 27.00,
+    "description": "Freshwater catch simmered cleanly in a sharp, aromatic stone-ground mustard paste and yellow turmeric broth.",
+    "image_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "l10",
+    "name": "Imperial Veg Makhanwala thali",
+    "category": "LUNCH",
+    "price": 21.00,
+    "description": "Seasonal garden vegetables stewed down inside a buttery tomato satin emulsion, served with premium rice.",
+    "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d1",
+    "name": "House Black Daal",
+    "category": "DINNER",
+    "price": 18.50,
+    "description": "Our legendary dark lentils, slow-cooked for 24 hours over charcoal, finished with hand-churned butter.",
+    "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": true
+  },
+  {
+    "id": "d2",
+    "name": "Truffle Glazed Roasted Duck",
+    "category": "DINNER",
+    "price": 68.00,
+    "description": "Crispy spiced skin duck with a wild berry reduction and fresh winter black truffle shavings.",
+    "image_url": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "d3",
+    "name": "Slow-Cooked Nihari Shank",
+    "category": "DINNER",
+    "price": 36.00,
+    "description": "Overnight tenderized lamb bone shank simmered in an aromatic, velvety stock reduction infused with vetiver roots.",
+    "image_url": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "d4",
+    "name": "Kasturi Malai Kofta",
+    "category": "DINNER",
+    "price": 22.00,
+    "description": "Cottage cheese and golden raisin croquettes swimming deep inside a silky cream, honey, and cashew satin base.",
+    "image_url": "https://images.unsplash.com/photo-1621447509374-24a9a4b3c959?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d5",
+    "name": "Smoked Butter Chicken",
+    "category": "DINNER",
+    "price": 25.50,
+    "description": "Charcoal grilled chicken pieces pulled and folded into a rich, sweet, and tangy tomato satin cream.",
+    "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d6",
+    "name": "Rampuri Gosht Korma",
+    "category": "DINNER",
+    "price": 31.00,
+    "description": "Royal mutton presentation featuring a golden-hued gravy base flavored with brown onions and screwpine essence.",
+    "image_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d7",
+    "name": "Tandoori Broccoli Bouquet",
+    "category": "DINNER",
+    "price": 19.50,
+    "description": "Whole broccoli florets marinated with cream cheese, crushed green cardamom, and toasted mace shards.",
+    "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d8",
+    "name": "Dum Nalli Rogan Josh",
+    "category": "DINNER",
+    "price": 33.00,
+    "description": "Premium cuts of lamb cooked in a classical thin, fiery red sauce extracted from Kashmiri cockscomb flowers.",
+    "image_url": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d9",
+    "name": "Saffron Paneer Pasanda",
+    "category": "DINNER",
+    "price": 23.00,
+    "description": "Sandwiched paneer triangles filled with nut paste, served inside a rich, layered saffron-almond broth.",
+    "image_url": "https://images.unsplash.com/photo-1621447509374-24a9a4b3c959?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "d10",
+    "name": "Clay-Pot Smoked Mutton Chops",
+    "category": "DINNER",
+    "price": 38.00,
+    "description": "Prime rib chops heavily marinated in stone-ground spices, char-grilled and smoked with hickory wood particles.",
+    "image_url": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "r1",
+    "name": "Crown Royal Biryani",
+    "category": "RICE",
+    "price": 32.00,
+    "description": "Long-grain basmati layers sealed in a clay pot with saffron strands, rose water, and tender marinated cuts.",
+    "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "r2",
+    "name": "Saffron Jeera Pulav",
+    "category": "RICE",
+    "price": 12.00,
+    "description": "Aromatic basmati rice tempered with toasted cumin seeds and Kashmiri saffron water.",
+    "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r3",
+    "name": "Wild Mushroom Risotto Rice",
+    "category": "RICE",
+    "price": 24.50,
+    "description": "Indrayani short-grain dynamic rice cooked to creaminess with truffle paste and field portobello mushrooms.",
+    "image_url": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r4",
+    "name": "Malabar Ghee Rice",
+    "category": "RICE",
+    "price": 14.00,
+    "description": "Fragrant Kaima rice steamed meticulously with pure cow ghee, crisp fried onions, and toasted whole cashews.",
+    "image_url": "https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r5",
+    "name": "Kashmiri Pulao Regal",
+    "category": "RICE",
+    "price": 18.00,
+    "description": "Sweet and savory long basmati grain studded with pomegranate arils, fresh apple cubes, and dry nut slivers.",
+    "image_url": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r6",
+    "name": "Curd Rice Monasterial",
+    "category": "RICE",
+    "price": 11.00,
+    "description": "Templed style mashed rice folded with thick set cream yogurt, mustard cracks, curry leaves, and green chilies.",
+    "image_url": "https://images.unsplash.com/photo-1621447509374-24a9a4b3c959?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r7",
+    "name": "Jackfruit Dum Biryani",
+    "category": "RICE",
+    "price": 26.00,
+    "description": "Marinated young raw jackfruit chunks slow-steamed under weight layers of whole grain basmati rice.",
+    "image_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r8",
+    "name": "Lemon Grass Infused Rice",
+    "category": "RICE",
+    "price": 13.00,
+    "description": "Zesty basmati grain steamed together with pressed lemon grass stalks, fresh mint, and kaffir lime oils.",
+    "image_url": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r9",
+    "name": "Hyderabadi Egg Dum Biryani",
+    "category": "RICE",
+    "price": 22.00,
+    "description": "Spiced golden boiled eggs layered with basmati grains, slow-cooked in the traditional handi style.",
+    "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "r10",
+    "name": "Imperial Brown Garlic Rice",
+    "category": "RICE",
+    "price": 15.50,
+    "description": "Fluffy long-grain rice tossed in deep caramelised wok-roasted garlic cloves and clarified butter drops.",
+    "image_url": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g1",
+    "name": "Old Delhi Butter Gravy",
+    "category": "GRAVYY",
+    "price": 19.00,
+    "description": "Velvety spiced tomato satin sauce heavily emulsified with butter and dried fenugreek leaves.",
+    "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g2",
+    "name": "Mughlai Cashew Kurma",
+    "category": "GRAVYY",
+    "price": 21.00,
+    "description": "Rich white gravy base crafted from stone-ground cashew nuts, cardamom pods, and cream.",
+    "image_url": "https://images.unsplash.com/photo-1621447509374-24a9a4b3c959?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g3",
+    "name": "Awadhi Almond Pasanda",
+    "category": "GRAVYY",
+    "price": 23.50,
+    "description": "A velvety silk presentation made from skinless blanched almonds, white pepper, and saffron threads.",
+    "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "g4",
+    "name": "Kolhapuri Fiery Masala",
+    "category": "GRAVYY",
+    "price": 18.00,
+    "description": "Thick texture crimson paste derived from dark toasted sesame seeds, poppy seeds, and heavy red clove chilies.",
+    "image_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g5",
+    "name": "Chettinad Pepper Salyna",
+    "category": "GRAVYY",
+    "price": 20.00,
+    "description": "Deeply aromatic reduction based around stone-pulverized black peppercorns, fennel seeds, and coconut milk.",
+    "image_url": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g6",
+    "name": "Nizami Spinach Saag",
+    "category": "GRAVYY",
+    "price": 19.50,
+    "description": "Finely hand-shredded field mustard greens and baby spinach creamed together over fire with charred garlic pins.",
+    "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g7",
+    "name": "Goan Coconut Xacuti",
+    "category": "GRAVYY",
+    "price": 22.00,
+    "description": "Complex curry consisting of 21 unique whole spices dry-roasted with fresh scraped coconut layers.",
+    "image_url": "https://images.unsplash.com/photo-1559561853-08026ff7446d?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g8",
+    "name": "Shahi Methi Chaman",
+    "category": "GRAVYY",
+    "price": 21.50,
+    "description": "Kashmiri signature gravy blending soft grated paneer with rich, bitter-sweet fresh fenugreek leaves.",
+    "image_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g9",
+    "name": "Imperial Dum Aloo Gravy",
+    "category": "GRAVYY",
+    "price": 17.50,
+    "description": "Pricked baby potatoes deep-fried and slow-simmered inside a rich, tangy spiced yogurt gravy foundation.",
+    "image_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "g10",
+    "name": "Malvani Spicy Seafood reduction",
+    "category": "GRAVYY",
+    "price": 26.00,
+    "description": "A fiery coastal specialty utilizing red Malvani chilies balanced with sour kokum extracts.",
+    "image_url": "https://images.unsplash.com/photo-1559561853-08026ff7446d?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "c1",
+    "name": "Artisanal Cold Brew Chai",
+    "category": "COLD DRINKS",
+    "price": 7.50,
+    "description": "Slow-extracted black tea blends infused with green cardamom, ginger, and organic milk over ice.",
+    "image_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c2",
+    "name": "Saffron Rose Lassi",
+    "category": "COLD DRINKS",
+    "price": 9.00,
+    "description": "Thick churned artisan yogurt blend infused with organic rose petals, pistachios, and saffron dust.",
+    "image_url": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "c3",
+    "name": "Wild Jamun Shahi Cooler",
+    "category": "COLD DRINKS",
+    "price": 8.50,
+    "description": "Fresh squeezed purple Java plum nectar served cold with black salt, mint rinds, and fizzy mineral spring soda.",
+    "image_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c4",
+    "name": "Alphonso Mango Nectar",
+    "category": "COLD DRINKS",
+    "price": 10.00,
+    "description": "Pureed, sun-ripened elite Alphonso mango pulp blended smooth with a drop of organic liquid cane sugar.",
+    "image_url": "https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c5",
+    "name": "Kandahari Pomegranate Tonic",
+    "category": "COLD DRINKS",
+    "price": 11.50,
+    "description": "Cold-pressed sweet red pomegranate juice accented cleanly with freshly shaved ginger juice and lime sprigs.",
+    "image_url": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c6",
+    "name": "Nimbu Pudina Sharbat",
+    "category": "COLD DRINKS",
+    "price": 6.50,
+    "description": "Crisp muddled garden spearmint leaves shaken with key lime juice, cumin powder, and Himalayan pink salt crystals.",
+    "image_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c7",
+    "name": "Spiced Buttermilk Nectar",
+    "category": "COLD DRINKS",
+    "price": 7.00,
+    "description": "Light, churned low-fat yogurt water spiced up cleanly with pulverized green chilies, cilantro, and roasted cumin.",
+    "image_url": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c8",
+    "name": "Imperial Ginger Lemonade",
+    "category": "COLD DRINKS",
+    "price": 8.00,
+    "description": "Sharp extracted hot ginger root muddled with fresh lemon rinds, shaken hard over crushed crystal ice beads.",
+    "image_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c9",
+    "name": "Royal Kokum Sherbet",
+    "category": "COLD DRINKS",
+    "price": 8.50,
+    "description": "Traditional deep crimson summer elixir derived from semi-dried Kokum plum rinds, sweetened with jaggery.",
+    "image_url": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "c10",
+    "name": "Saffron Infused Almond Milk",
+    "category": "COLD DRINKS",
+    "price": 11.00,
+    "description": "Pure stone-crushed almond nectar served chilled with heavy infusions of active saffron threads.",
+    "image_url": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds1",
+    "name": "24K Gold Leaf Elaneer Payasam",
+    "category": "DESSERT",
+    "price": 16.00,
+    "description": "Chilled tender coconut cream nectar sweetened with palm jaggery, crowned with pure edible gold leaf.",
+    "image_url": "https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  },
+  {
+    "id": "ds2",
+    "name": "Pistachio Shahi Tukda",
+    "category": "DESSERT",
+    "price": 13.50,
+    "description": "Ghee-fried artisan bread soaked in condensed saffron rabri milk, topped with crushed slivered pistachios.",
+    "image_url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds3",
+    "name": "Alphonso Malai Kulfi Crystal",
+    "category": "DESSERT",
+    "price": 11.00,
+    "description": "Traditional dense, slow-reduced frozen milk dessert flavored with pureed premium mango pulp and green cardamom.",
+    "image_url": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds4",
+    "name": "Baked Gajar Halwa Tart",
+    "category": "DESSERT",
+    "price": 14.00,
+    "description": "Caramelized red winter carrots stewed down in whole milk, set neatly into a buttery, crumbly shortbread crust shell.",
+    "image_url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds5",
+    "name": "Saffron Infused Rasmalai Trio",
+    "category": "DESSERT",
+    "price": 12.50,
+    "description": "Three delicate paneer discs poached gently in sugary whey, resting submerged under thick cardamom-infused heavy cream syrup.",
+    "image_url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds6",
+    "name": "Dark Chocolate Chili Mousse",
+    "category": "DESSERT",
+    "price": 15.00,
+    "description": "Fluffy, whipped dark luxury cocoa base carrying a hidden creeping warmth of crushed red Guntur chili dust.",
+    "image_url": "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds7",
+    "name": "Rose Petal Sandesh",
+    "category": "DESSERT",
+    "price": 10.50,
+    "description": "Freshly kneaded soft milk curd fudge molded delicately together with wild organic sundried rose petal preserves.",
+    "image_url": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds8",
+    "name": "Shahi Badam Halwa Elegance",
+    "category": "DESSERT",
+    "price": 16.50,
+    "description": "Rich almond paste confection cooked with pure ghee, garnished heavily with toasted silver almonds.",
+    "image_url": "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds9",
+    "name": "Kesar Pista Phirni Cups",
+    "category": "DESSERT",
+    "price": 12.00,
+    "description": "Slow-cooked ground rice pudding set beautifully in traditional clay cups, infused with saffron and pistachios.",
+    "image_url": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&q=80&w=600",
+    "is_signature": false,
+    "is_today_special": false
+  },
+  {
+    "id": "ds10",
+    "name": "Figs and Walnut Ice Cream",
+    "category": "DESSERT",
+    "price": 13.00,
+    "description": "Artisanal churned cream folded together with slow-honey-roasted black figs and crushed walnut fragments.",
+    "image_url": "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&q=80&w=600",
+    "is_signature": true,
+    "is_today_special": false
+  }
+]

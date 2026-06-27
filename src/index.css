@@ -1,0 +1,58 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-gold: #D4AF37;
+}
+
+html { scroll-behavior: smooth; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
+::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #cbd5e1; }
+
+/* 3D Rolling Plate */
+@keyframes plate-roll {
+  0%   { transform: rotate(0deg) rotateX(10deg) rotateY(0deg); }
+  25%  { transform: rotate(90deg) rotateX(0deg) rotateY(10deg); }
+  50%  { transform: rotate(180deg) rotateX(-10deg) rotateY(0deg); }
+  75%  { transform: rotate(270deg) rotateX(0deg) rotateY(-10deg); }
+  100% { transform: rotate(360deg) rotateX(10deg) rotateY(0deg); }
+}
+.animate-plate-spin {
+  animation: plate-roll 25s linear infinite;
+  transform-style: preserve-3d;
+}
+
+/* Float */
+@keyframes float-simple {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+.plate-3d-perspective { perspective: 1200px; }
+.plate-container-3d {
+  transform-style: preserve-3d;
+  animation: float-simple 6s ease-in-out infinite;
+  transition: all 0.5s ease;
+}
+.plate-container-3d:hover {
+  animation-play-state: paused;
+  transform: scale(1.03);
+}
+
+/* Infinite Marquee */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee { animation: marquee 35s linear infinite; }
+
+/* Toast slide-in */
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.toast-enter { animation: toast-in 0.3s ease forwards; }
